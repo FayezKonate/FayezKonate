@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Fayez 👋
 
-<!--
-**FayezKonate/FayezKonate** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Third-year Computer Science student (Big Data \& AI) at ESIN,
+International University of Rabat (UIR).
 
-Here are some ideas to get you started:
+## Background
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Two years of preparatory classes (MP2I) at 2iE, Burkina Faso
+
+## Languages
+
+C · Java · Python · OCaml · SQL · MATLAB · Scilab
+
+## Currently
+
+* Learning pandas, Excel and scikit-learn
+* Working on an IoT/AI composting project (waste recognition model not trained yet)
+
+## Goal
+
+Data/AI internship, June–August 2027
+
